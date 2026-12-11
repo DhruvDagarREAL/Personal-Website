@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "title": "Personal Website",
+    "description": "Personal portfolio website built with Astro"
+  },
+  {
+    "id": 2,
+    "title": "Project Two",
+    "description": "Second project description"
+  }
+]

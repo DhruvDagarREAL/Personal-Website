@@ -1,0 +1,12 @@
+/* Global styles */
+:root {
+  --primary-color: #3b82f6;
+  --secondary-color: #1e293b;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
